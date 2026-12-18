@@ -1,9 +1,9 @@
-import React, { useEffect, useState } from "react";
 import * as domain from "../domain/feedback";
-import { useSaved } from "../infrastructure/useSaved";
+import { useSaved } from "./useSaved";
+import { browserStorage } from "../infrastructure/browserStorage";
 export function App() {
   const [comments, set] = useSaved<{ text: string; likes: number }[]>(
-    "feedback",
+    browserStorage,
     [],
   );
 
