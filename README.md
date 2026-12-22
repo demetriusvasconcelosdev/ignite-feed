@@ -15,3 +15,17 @@ A single example post with comments persisted in browser storage.
 ## Verification
 
 Run `npm test` and `npm run build` with Node 24.18 or newer.
+
+<!-- fluxo -->
+## Fluxo da aplicação
+
+Escreva um comentário na publicação e clique em **Publicar**. Um clique em **Aplaudir** incrementa o contador desse comentário.
+
+**1. Publicação e campo de resposta**
+
+![Publicação e campo de resposta](docs/fluxo/1.png)
+
+**2. Comentário publicado com um aplauso**
+
+![Comentário publicado com um aplauso](docs/fluxo/2.png)
+<!-- /fluxo -->
